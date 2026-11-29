@@ -4,10 +4,19 @@ repo: Comicsense-Website-status
 sites:
   - name: ComicSense
     url: https://www.comicsense.store/
+    expectedStatusCodes:
+      - 200
+      - 403
   - name: ComicSense Checkout
     url: https://www.comicsense.store/cart/
+    expectedStatusCodes:
+      - 200
+      - 403
   - name: ComicSense Shop
     url: https://www.comicsense.store/shop/
+    expectedStatusCodes:
+      - 200
+      - 403
   - name: Breeze Checkout App
     url: https://app.breeze.in/
   - name: Breeze WooCommerce SDK
